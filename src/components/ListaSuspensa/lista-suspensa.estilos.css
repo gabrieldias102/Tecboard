@@ -1,0 +1,18 @@
+.lista-suspensa-form {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #4a4949;
+  background-color: transparent;
+
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 120%;
+  color: #ffffff;
+
+  padding: 8px 16px;
+}
+
+.lista-suspensa-form option {
+  background-color: #212121;
+  color: #ffffff;
+}
